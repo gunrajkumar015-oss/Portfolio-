@@ -101,12 +101,13 @@
         </div>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-6">
-        <article data-category="web"
-         class="project-card p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 flex flex-col justify-between">
+      <div class="grid md:grid-cols-2 gap-6">        
+
+        <article data-category="web" data-project="Social_media_app" role="button" tabindex="0"
+          class="project-card group p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 hover:border-emerald-500/60 dark:hover:border-emerald-400/50 transition flex flex-col justify-between cursor-pointer">
           <div>
             <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">01 / FULL-STACK PLATFORM</div>
-            <h3 class="text-xl font-bold">Social Media App</h3>
+            <h3 class="text-xl font-bold group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">Social Media App</h3>
             <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
               Multi-role platform with feeds, personal workspace tools, authentication, and real-time updates across devices.
             </p>
@@ -117,10 +118,11 @@
           </div>
         </article>
 
+
         <article data-category="web" data-project="youthsphere" role="button" tabindex="0"
           class="project-card group p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 hover:border-emerald-500/60 dark:hover:border-emerald-400/50 transition flex flex-col justify-between cursor-pointer">
           <div>
-            <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">01 / CAMPUS & SOCIAL PLATFORM</div>
+            <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">02 / CAMPUS & SOCIAL PLATFORM</div>
             <h3 class="text-xl font-bold group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">YouthSphere / Sphere</h3>
             <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
               Cross-platform campus social network and productivity suite with polls, confessions, community hubs, personal workspace tools, and role-gated institute portals.
@@ -135,7 +137,7 @@
         <article data-category="data" data-project="analytics" role="button" tabindex="0"
           class="project-card group p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 hover:border-emerald-500/60 dark:hover:border-emerald-400/50 transition flex flex-col justify-between cursor-pointer">
           <div>
-            <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">02 / ANALYTICS & VISUALIZATION</div>
+            <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">03 / ANALYTICS & VISUALIZATION</div>
             <h3 class="text-xl font-bold group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">Django Data Analytics & ML Suite</h3>
             <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
               Interactive analytics workflow supporting CSV ingestion, manual dataset entry, Plotly visualizations, and ML experiments including PCA, clustering, and HMMs.
@@ -162,17 +164,17 @@
           </div>
         </article>
 
-        <article data-category="data"
-         class="project-card p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 flex flex-col justify-between">
+        <article data-category="data" data-project="data_science" role="button" tabindex="0"
+          class="project-card group p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 hover:border-emerald-500/60 dark:hover:border-emerald-400/50 transition flex flex-col justify-between cursor-pointer">
           <div>
             <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">05 / APPLIED SYSTEM</div>
-            <h3 class="text-xl font-bold">Guided Triage &amp; Workflow App</h3>
+            <h3 class="text-xl font-bold group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">Guided Triage &amp; Workflow App</h3>
             <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
               Structured decision assistant with dashboards, automated notifications, and clean record tracking.
             </p>
           </div>
           <div class="mt-6 pt-4 border-t border-zinc-100 dark:border-zinc-800 flex items-center justify-between text-xs font-mono text-zinc-500">
-            <span>Workflow • API • Reporting</span>
+            <span>Workflow • API • Reporting<</span>
             <span class="text-emerald-600 dark:text-emerald-400 group-hover:underline">Case Study →</span>
           </div>
         </article>
@@ -377,7 +379,7 @@
           'Passkey-gated institute portals with separate student and faculty role permissions'
         ],
         stack: ['Flutter', 'Dart', 'Riverpod', 'GoRouter', 'Firebase', 'Django', 'React', 'Tailwind CSS v4'],
-        repo: 'https://github.com/gunrajkumar015-oss'
+        repo: 'https://github.com/gunrajkumar015-oss/YouthSphare'
       },
       analytics: {
         tag: '02 / ANALYTICS & VISUALIZATION',
@@ -390,7 +392,7 @@
           'Implemented Gaussian Naïve Bayes, PCA dimensionality reduction, K-Means vs. GMM, DBSCAN, and Hidden Markov Models'
         ],
         stack: ['Python', 'Django', 'Pandas', 'NumPy', 'Scikit-Learn', 'Plotly', 'Matplotlib'],
-        repo: 'https://github.com/gunrajkumar015-oss'
+        repo: 'https://github.com/gunrajkumar015-oss/Data_Science'
       },
       healthcare: {
         tag: '03 / CAPSTONE • BACKEND',
@@ -403,7 +405,7 @@
           'Automated SMTP prescription email delivery directly from the backend workflow'
         ],
         stack: ['Python', 'Django', 'SQLite', 'SMTP', 'HTML/CSS', 'REST Routing'],
-        repo: 'https://github.com/gunrajkumar015-oss'
+        repo: 'https://github.com/gunrajkumar015-oss/healthcare_poject'
       },
       webtools: {
         tag: '04 / FULL-STACK WEB APPS',
@@ -416,7 +418,7 @@
           'MERN Resume Builder: Live template switching, custom accent colors, modal editors, and MongoDB persistence'
         ],
         stack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Django', 'Tailwind CSS v4'],
-        repo: 'https://github.com/gunrajkumar015-oss'
+        repo: 'https://github.com/gunrajkumar015-oss/Minihost'
       }
     };
 
