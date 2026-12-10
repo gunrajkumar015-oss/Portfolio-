@@ -97,7 +97,8 @@
         <div class="flex gap-2 text-xs font-mono">
           <button data-filter="all" class="filter-btn px-3 py-1.5 rounded-md bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 cursor-pointer">All</button>
           <button data-filter="web" class="filter-btn px-3 py-1.5 rounded-md border border-zinc-300 dark:border-zinc-700 cursor-pointer">Web &amp; App</button>
-          <button data-filter="data" class="filter-btn px-3 py-1.5 rounded-md border border-zinc-300 dark:border-zinc-700 cursor-pointer">Data &amp; ML</button>
+          <button data-filter="data" class="filter-btn px-3 py-1.5 rounded-md border border-zinc-300 dark:border-zinc-700 cursor-pointer">AI &amp; Hackathon</button>
+          <button data-filter="ai" class="filter-btn px-3 py-1.5 rounded-md border border-zinc-300 dark:border-zinc-700 cursor-pointer">Data &amp; ML</button>
         </div>
       </div>
 
@@ -193,6 +194,37 @@
             <span class="text-emerald-600 dark:text-emerald-400 group-hover:underline">Case Study →</span>
           </div>
         </article>
+
+        <article data-category="ai" data-project="sih" role="button" tabindex="0"
+          class="project-card group p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 hover:border-emerald-500/60 dark:hover:border-emerald-400/50 transition flex flex-col justify-between cursor-pointer">
+          <div>
+            <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">07 / Smart India Hackathon (SIH)</div>
+            <h3 class="text-xl font-bold group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">SIH Solutions Prototype</h3>
+            <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+              problem-statement-driven hackathon solution built for rapid validation, structured workflows, role-based dashboard, and clear civic/institutional impact.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-zinc-100 dark:border-zinc-800 flex items-center justify-between text-xs font-mono text-zinc-500">
+            <span>Hackathon • Python • Django • Full-Stack</span>
+            <span class="text-emerald-600 dark:text-emerald-400 group-hover:underline">Case Study →</span>
+          </div>
+        </article>
+
+        <article data-category="ai" data-project="airesume" role="button" tabindex="0"
+          class="project-card group p-6 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/50 hover:border-emerald-500/60 dark:hover:border-emerald-400/50 transition flex flex-col justify-between cursor-pointer">
+          <div>
+            <div class="text-xs font-mono text-zinc-500 dark:text-zinc-400 mb-2">08 / AI CAREER TOOL</div>
+            <h3 class="text-xl font-bold group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition">AI Resume Builder &amp; Tailoring Studio</h3>
+            <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+              Resume builder combining dynamic templates, accent themes, and live previews with ai-assisted bullet refinements, ATS keyword alignment, and export workflows.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-zinc-100 dark:border-zinc-800 flex items-center justify-between text-xs font-mono text-zinc-500">
+            <span>MERN • AI Prompts • Live Preview</span>
+            <span class="text-emerald-600 dark:text-emerald-400 group-hover:underline">Case Study →</span>
+          </div>
+        </article>
+
       </div>
     </section>
 
@@ -369,7 +401,7 @@
     // 3. Project Case-Study Modal Data & Logic
     const caseStudies = {
       youthsphere: {
-        tag: '01 / CAMPUS & SOCIAL PLATFORM',
+        tag: '02 / CAMPUS & SOCIAL PLATFORM',
         title: 'YouthSphere / Sphere',
         problem: 'Students needed a unified campus hub combining academic tools, institute-specific spaces, and social interaction without switching across fragmented apps.',
         architecture: 'Initially architected as a 34-page Django + React/Vite web platform, then ported to a cross-platform Flutter client powered by Riverpod, GoRouter, Cloud Firestore, Firebase Auth, and local emulator workflows.',
@@ -382,7 +414,7 @@
         repo: 'https://github.com/gunrajkumar015-oss/YouthSphare'
       },
       analytics: {
-        tag: '02 / ANALYTICS & VISUALIZATION',
+        tag: '03 / ANALYTICS & VISUALIZATION',
         title: 'Django Data Analytics & ML Suite',
         problem: 'Exploring tabular datasets and comparing unsupervised or probabilistic models often requires repetitive boilerplate scripts before visual insights emerge.',
         architecture: 'Built a web-based data analytics workbench in Django paired with Python scientific libraries and interactive Plotly rendering, alongside modular ML experiment pipelines.',
@@ -395,7 +427,7 @@
         repo: 'https://github.com/gunrajkumar015-oss/Data_Science'
       },
       healthcare: {
-        tag: '03 / CAPSTONE • BACKEND',
+        tag: '06 / CAPSTONE • BACKEND',
         title: 'Healthcare Assistant Platform',
         problem: 'Patients and clinic staff needed a structured preliminary symptom-triage flow and faster digital prescription delivery.',
         architecture: 'Led backend development in Django within a five-member team—designing URL routing, role-based doctor/patient views, rule-based symptom triage logic, and automated email dispatch.',
@@ -417,9 +449,35 @@
           'GNN News & News1947: Reader and Writer/Reporter workflows with rich-text publishing and editorial approval',
           'MERN Resume Builder: Live template switching, custom accent colors, modal editors, and MongoDB persistence'
         ],
-        stack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Django', 'Tailwind CSS v4'],
+        stack: ['Django', 'Tailwind CSS v4'],
         repo: 'https://github.com/gunrajkumar015-oss/Minihost'
-      }
+      },
+      sih: {
+        tag: '07 / SMART INDIA HACKATHON (SIH)',
+        title: 'SIH Solution Prototype',
+        problem: 'Hackathon problem statements demand a fast, reliable end-to-end prototype that addresses real operational bottlenecks with clear data flow and user roles',
+        architecture: 'Structured modularly around a clean frontend dashboard, backend API/routing layer, and testable sample datasets so judges can verify core workflows without setup friction.',
+        highlights: [
+          'End-to-end problem-to-solution architecture aligned with SIH evaluation criteria',
+          'Role-based views, status tracking, and actionable reporting summaries',
+          'Ready to swap in your exact SIH problem statement ID, team role, and demo link'
+        ],
+        stack: ['Python', 'REST API', 'React / HTML', 'Database', 'Git'],
+        repo: 'https://github.com/gunrajkumar015-oss/SIH_Project_Manthan'
+      },
+      airesume: {
+        tag: '08 / AI CAREER TOOL',
+        title: 'AI Resume Builder & Tailoring Studio',
+        problem: 'Job seekers often struggle to adapt resume bullet points for specific roles while keeping formatting consistent and ATS-friendly.',
+        architecture: 'Built on a MERN-style resume editor with structured JSON sections, live template/color switching, and AI-assisted drafting/keyword-matching steps before final export.',
+        highlights: [
+          'Live resume preview with template switching and custom accent color controls',
+          'AI-assisted summary/bullet rewriting and role-specific skill gap checks',
+          'Persistent profile storage with clean print/PDF export readiness'
+        ],
+        stack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Tailwind CSS v4', 'AI Workflows'],
+        repo: 'https://github.com/gunrajkumar015-oss/ai_resume'
+      },
     };
 
     const modal = document.getElementById('project-modal');
