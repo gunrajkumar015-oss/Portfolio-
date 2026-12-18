@@ -139,9 +139,9 @@
           </div>
         </div>
 
-        <!-- Profile Image with Monogram Fallback -->
-        <div class="shrink-0 self-start md:self-center">
-          <div class="relative w-32 h-32 md:w-40 md:h-40 rounded-2xl overflow-hidden border-2 border-emerald-500/50 bg-zinc-900 dark:bg-zinc-900 shadow-lg flex items-center justify-center">
+        <!-- Profile Image with Monogram Fallback (Large Portrait + Glow) -->
+        <div class="shrink-0 self-center">
+          <div class="relative w-64 h-80 sm:w-72 sm:h-96 md:w-80 md:h-[400px] rounded-2xl overflow-hidden border-2 border-emerald-500/70 bg-zinc-900 shadow-[0_0_40px_-10px_rgba(16,185,129,0.45)] flex items-center justify-center transition duration-300 hover:border-emerald-400 hover:shadow-[0_0_50px_-5px_rgba(16,185,129,0.6)]">
             <img
               src="./profile.jpg"
               alt="Gunraj Kumar profile photo"
@@ -149,7 +149,7 @@
               onload="this.nextElementSibling.classList.add('hidden')"
               onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden')"
             />
-            <span aria-hidden="true" class="font-mono text-3xl md:text-4xl font-bold tracking-tight text-emerald-400">
+            <span aria-hidden="true" class="font-mono text-5xl font-bold tracking-tight text-emerald-400">
               GK
             </span>
           </div>
